@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:padding="24dp">
+
+    <!-- Greeting -->
+    <TextView
+        android:id="@+id/txtGreeting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hi,"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:textColor="#A26E00"
+        android:fontFamily="serif"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Date and Time -->
+    <TextView
+        android:id="@+id/txtDateTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Monday, June 15, 2025 | 10:00 AM"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:fontFamily="serif"
+        app:layout_constraintTop_toBottomOf="@id/txtGreeting"
+        app:layout_constraintStart_toStartOf="@id/txtGreeting"
+        android:layout_marginTop="4dp" />
+
+    <!-- Button: Add Transaction -->
+    <Button
+        android:id="@+id/btnAddTransaction"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Add Transaction"
+        android:textAllCaps="false"
+        android:textStyle=""
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:fontFamily="serif"
+        app:layout_constraintTop_toBottomOf="@id/txtDateTime"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp" />
+
+    <!-- Button: Transaction List -->
+    <Button
+        android:id="@+id/btnTransactionList"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Transaction List"
+        android:textAllCaps="false"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:textStyle=""
+        android:fontFamily="serif"
+        app:layout_constraintTop_toBottomOf="@id/btnAddTransaction"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- Button: Products -->
+    <Button
+        android:id="@+id/btnProduct"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Products"
+        android:textAllCaps="false"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:textStyle=""
+        android:fontFamily="serif"
+        app:layout_constraintTop_toBottomOf="@id/btnTransactionList"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- Button: Settings -->
+    <Button
+        android:id="@+id/btnSettings"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Settings"
+        android:textAllCaps="false"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:textStyle=""
+        android:fontFamily="serif"
+        app:layout_constraintTop_toBottomOf="@id/btnProduct"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- Button: Logout -->
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:textAllCaps="false"
+        android:backgroundTint="#A26E00"
+        android:textColor="#FFFFFF"
+        android:textStyle=""
+        android:fontFamily="serif"
+        app:layout_constraintTop_toBottomOf="@id/btnSettings"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

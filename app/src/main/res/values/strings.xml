@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">KasirGagal</string>
+    <string-array name="metode_pembayaran_array">
+        <item>Cash</item>
+        <item>Cashless</item>
+    </string-array>
+
+</resources>
