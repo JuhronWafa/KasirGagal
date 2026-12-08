@@ -19,6 +19,3 @@ local.properties
 
 # Firebase configuration
 /app/google-services.json
-
-# Duplicate project configuration
-/KasirGagal/
